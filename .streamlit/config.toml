@@ -1,0 +1,13 @@
+[theme]
+# Set the base to 'light' for a clean, bright base
+base="dark Blue" 
+# Primary color for interactive elements like buttons and links
+primaryColor="#FF69B4" # Hot Pink
+# The background color of the main content area
+backgroundColor="#F0F8FF" # Alice Blue
+# The background color for the sidebar and other elements
+secondaryBackgroundColor="#d8dbe1ff" # Pink
+# The color for text
+textColor="#f60707ff"
+# Font family
+font="sans serif"
